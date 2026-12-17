@@ -25,7 +25,7 @@ function getAverageTitleLength(array $items): float
 
     return round($totalLength / count($items), 1);
 }
-
+// test
 // Текстовая отметка по уровню новости: Колледж — внутренний, Город — городской, Регион — региональный
 function getLevelBadge(string $level): string
 {
